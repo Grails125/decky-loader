@@ -52,7 +52,9 @@
     "MultiplePluginsInstallModal": {
         "confirm": "您確定要進行以下的修改嗎？",
         "description": {
+            "downgrade": "將 {{name}} 降級到 {{version}}",
             "install": "安裝 {{name}} {{version}}",
+            "overwrite": "用 {{version}} 覆蓋 {{name}}",
             "reinstall": "重新安裝 {{name}} {{version}}",
             "update": "更新 {{name}} 的版本到 {{version}}"
         },
@@ -61,19 +63,38 @@
             "loading": "執行中"
         },
         "title": {
+            "downgrade_one": "降級 1 個外掛程式",
+            "downgrade_other": "降級 {{count}} 個外掛程式",
+            "install_one": "安裝 1 個外掛程式",
             "install_other": "安裝 {{count}} 個外掛程式",
+            "mixed_one": "修改 1 個外掛程式",
             "mixed_other": "修改 {{count}} 個外掛程式",
+            "overwrite_one": "覆蓋 1 個外掛程式",
+            "overwrite_other": "覆蓋 {{count}} 個外掛程式",
+            "reinstall_one": "重新安裝 1 個外掛程式",
             "reinstall_other": "重新安裝 {{count}} 個外掛程式",
+            "update_one": "更新 1 個外掛程式",
             "update_other": "更新 {{count}} 個外掛程式"
         }
     },
     "PluginCard": {
+        "plugin_downgrade": "降級",
         "plugin_full_access": "此外掛程式擁有您的 Steam Deck 的完整存取權。",
         "plugin_install": "安裝",
         "plugin_no_desc": "未提供描述。",
+        "plugin_overwrite": "覆蓋",
+        "plugin_reinstall": "重新安裝",
+        "plugin_update": "更新",
         "plugin_version_label": "外掛程式版本"
     },
     "PluginInstallModal": {
+        "disabled": "安裝完成後將重新啟用外掛程式",
+        "downgrade": {
+            "button_idle": "降級",
+            "button_processing": "正在降級",
+            "desc": "您確定要將 {{artifact}} 降級到 {{version}} 嗎？",
+            "title": "降級 {{artifact}}"
+        },
         "install": {
             "button_idle": "安裝",
             "button_processing": "正在安裝",
@@ -81,6 +102,13 @@
             "title": "安裝 {{artifact}}"
         },
         "no_hash": "此外掛程式沒有提供 hash 驗證，安裝可能有風險。",
+        "not_installed": "（未安裝）",
+        "overwrite": {
+            "button_idle": "覆蓋",
+            "button_processing": "正在覆蓋",
+            "desc": "您確定要用 {{version}} 覆蓋 {{artifact}} 嗎？",
+            "title": "覆蓋 {{artifact}}"
+        },
         "reinstall": {
             "button_idle": "重新安裝",
             "button_processing": "正在重新安裝",
@@ -95,6 +123,8 @@
         }
     },
     "PluginListIndex": {
+        "disable": "停用",
+        "enable": "啟用",
         "freeze": "禁止更新",
         "hide": "快速存取：隱藏",
         "no_plugin": "未安裝外掛程式！",
@@ -104,16 +134,27 @@
         "show": "快速存取：顯示",
         "unfreeze": "允許更新",
         "uninstall": "解除安裝",
+        "update_all_one": "更新 1 個外掛程式",
         "update_all_other": "更新 {{count}} 個外掛程式",
         "update_to": "更新到 {{name}}"
     },
     "PluginListLabel": {
+        "disabled": "外掛程式已停用",
         "hidden": "已從快速存取選單中移除"
     },
     "PluginLoader": {
         "decky_title": "Decky",
         "decky_update_available": "可更新至版本 {{tag_name}}！",
         "error": "錯誤",
+        "plugin_disable": {
+            "button": "停用",
+            "desc": "您確定要停用 {{name}} 嗎？",
+            "error": "停用 {{name}} 時發生錯誤",
+            "title": "停用 {{name}}"
+        },
+        "plugin_enable": {
+            "error": "啟用 {{name}} 時發生錯誤"
+        },
         "plugin_error_uninstall": "載入 {{name}} 導致上述異常。這通常意味著該外掛程式需要針對新版本的 SteamUI 進行更新。在 Decky 設定中檢查是否存在更新，或評估刪除此外掛程式。",
         "plugin_load_error": {
             "message": "載入外掛程式 {{name}} 發生錯誤",
@@ -124,9 +165,13 @@
             "desc": "您確定要解除安裝 {{name}} 嗎？",
             "title": "解除安裝 {{name}}"
         },
+        "plugin_update_one": "可更新 1 個外掛程式！",
         "plugin_update_other": "可更新 {{count}} 個外掛程式！"
     },
     "PluginView": {
+        "disabled_one": "1 個外掛程式已停用",
+        "disabled_other": "{{count}} 個外掛程式已停用",
+        "hidden_one": "1 個外掛程式已隱藏",
         "hidden_other": "{{count}} 個外掛程式已隱藏"
     },
     "RemoteDebugging": {
@@ -191,6 +236,16 @@
         "testing_title": "測試"
     },
     "Store": {
+        "download_progress_info": {
+            "download_remote": "正在下載外部二進位檔案",
+            "download_zip": "正在下載外掛程式",
+            "increment_count": "正在計入下載次數",
+            "installing_plugin": "正在安裝外掛程式",
+            "open_zip": "正在開啟 ZIP 檔案",
+            "parse_zip": "正在解析 ZIP 檔案",
+            "start": "正在初始化",
+            "uninstalling_previous": "正在解除安裝舊版本"
+        },
         "store_contrib": {
             "desc": "如果您想為 Decky 外掛程式商店做貢獻，請查看 GitHub 上的 SteamDeckHomebrew/decky-plugin-template 儲存庫。README 中提供了有關開發和發佈的資訊。",
             "label": "貢獻"
@@ -239,7 +294,11 @@
         }
     },
     "Testing": {
-        "download": "下載"
+        "download": "下載",
+        "error": "安裝 PR 時發生錯誤",
+        "header": "以下版本的 Decky Loader 是根據開放的第三方 Pull Request 所建置。Decky Loader 團隊尚未驗證它們的功能或安全性，且可能已經過時。",
+        "loading": "正在載入尚未合併的 Pull Request...",
+        "start_download_toast": "正在下載 PR #{{id}}"
     },
     "TitleView": {
         "decky_store_desc": "開啟 Decky 商店",

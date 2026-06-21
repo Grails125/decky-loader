@@ -52,28 +52,49 @@
     "MultiplePluginsInstallModal": {
         "confirm": "确定要进行以下修改吗？",
         "description": {
+            "downgrade": "降级 {{name}} 到 {{version}}",
             "install": "安装 {{name}} {{version}}",
+            "overwrite": "用 {{version}} 覆盖 {{name}}",
             "reinstall": "重装 {{name}} {{version}}",
-            "update": "更新 {{name}} to {{version}}"
+            "update": "更新 {{name}} 到 {{version}}"
         },
         "ok_button": {
             "idle": "确认",
             "loading": "工作中"
         },
         "title": {
+            "downgrade_one": "降级 1 个插件",
+            "downgrade_other": "降级 {{count}} 个插件",
+            "install_one": "安装 1 个插件",
             "install_other": "安装 {{count}} 个插件",
+            "mixed_one": "更改 1 个插件",
             "mixed_other": "更改 {{count}} 个插件",
+            "overwrite_one": "覆盖 1 个插件",
+            "overwrite_other": "覆盖 {{count}} 个插件",
+            "reinstall_one": "重装 1 个插件",
             "reinstall_other": "重装 {{count}} 个插件",
+            "update_one": "更新 1 个插件",
             "update_other": "更新 {{count}} 个插件"
         }
     },
     "PluginCard": {
+        "plugin_downgrade": "降级",
         "plugin_full_access": "此插件可以完全访问你的 Steam Deck。",
         "plugin_install": "安装",
         "plugin_no_desc": "无描述提供。",
+        "plugin_overwrite": "覆盖",
+        "plugin_reinstall": "重装",
+        "plugin_update": "更新",
         "plugin_version_label": "插件版本"
     },
     "PluginInstallModal": {
+        "disabled": "插件将在安装完成后重新启用",
+        "downgrade": {
+            "button_idle": "降级",
+            "button_processing": "正在降级",
+            "desc": "你确定要将 {{artifact}} 降级到 {{version}} 吗？",
+            "title": "降级 {{artifact}}"
+        },
         "install": {
             "button_idle": "安装",
             "button_processing": "安装中",
@@ -81,6 +102,13 @@
             "title": "安装 {{artifact}}"
         },
         "no_hash": "此插件没有哈希校验值，你需要自行承担安装风险。",
+        "not_installed": "（未安装）",
+        "overwrite": {
+            "button_idle": "覆盖",
+            "button_processing": "正在覆盖",
+            "desc": "你确定要用 {{version}} 覆盖 {{artifact}} 吗？",
+            "title": "覆盖 {{artifact}}"
+        },
         "reinstall": {
             "button_idle": "重新安装",
             "button_processing": "正在重新安装",
@@ -95,6 +123,8 @@
         }
     },
     "PluginListIndex": {
+        "disable": "禁用",
+        "enable": "启用",
         "freeze": "暂停更新",
         "hide": "在快速访问菜单中隐藏",
         "no_plugin": "没有安装插件！",
@@ -104,16 +134,27 @@
         "show": "在快速访问菜单中显示",
         "unfreeze": "允许更新",
         "uninstall": "卸载",
+        "update_all_one": "更新 1 个插件",
         "update_all_other": "更新 {{count}} 个插件",
         "update_to": "更新 {{name}}"
     },
     "PluginListLabel": {
+        "disabled": "插件已禁用",
         "hidden": "在快速访问菜单中已隐藏"
     },
     "PluginLoader": {
         "decky_title": "Decky",
         "decky_update_available": "新版本 {{tag_name}} 可用！",
         "error": "错误",
+        "plugin_disable": {
+            "button": "禁用",
+            "desc": "你确定要禁用 {{name}} 吗？",
+            "error": "禁用 {{name}} 时出错",
+            "title": "禁用 {{name}}"
+        },
+        "plugin_enable": {
+            "error": "启用 {{name}} 时出错"
+        },
         "plugin_error_uninstall": "加载 {{name}} 时引起了上述异常。这通常意味着插件需要更新以适应 SteamUI 的新版本。请检查插件是否有更新，或在 Decky 设置中的插件部分将其移除。",
         "plugin_load_error": {
             "message": "加载插件 {{name}} 错误",
@@ -124,9 +165,13 @@
             "desc": "你确定要卸载 {{name}} 吗?",
             "title": "卸载 {{name}}"
         },
+        "plugin_update_one": "1 个插件有更新！",
         "plugin_update_other": "{{count}} 个插件有更新！"
     },
     "PluginView": {
+        "disabled_one": "1 个插件已禁用",
+        "disabled_other": "{{count}} 个插件已禁用",
+        "hidden_one": "此列表隐藏了 1 个插件",
         "hidden_other": "此列表隐藏了 {{count}} 个插件"
     },
     "RemoteDebugging": {
@@ -192,6 +237,7 @@
     },
     "Store": {
         "download_progress_info": {
+            "download_remote": "正在下载外部二进制文件",
             "download_zip": "正在下载插件",
             "increment_count": "正在计入下载次数",
             "installing_plugin": "正在安装插件",
